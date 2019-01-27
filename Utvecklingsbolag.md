@@ -21,6 +21,10 @@ Men det blev problem med detta eftersom på laptopen fick alla 6 julklappstipsen
 transform: scale(1.5); `
 Sidan består av samma huvudkomponenter som huvudsidan, det vill säga den har samma header, footer och bakgrundsbild. 
 
+Jag hade även tänkt göra en faktasida om tomten men eftersom det blev så thight med tid valde jag att istället bara länka till en wikipediasida om tomten i en av mina länkar i min meny. På den sista länken i menyn hade jag först tänkt att ha en sida med massa bilder på tomten men eftersom jag inte hann med det valde jag att länka till en sida med ett tomtespel istället. På båda länkarena använder jag mig av `target="_blank"` så att sidan öppnas i en ny flik. 
+
+Jag hade i min skiss med ett snöfall med snöflingar som föll som bakgrund på huvudsidan. Jag försökte skriva javascript som åstakom detta men lyckades inte. Så jag valde att googla runt och hittade flera lösningar och jag testade en av dom och den fungerade bra. Jag har lagt in den på min sida med just nu är den är just nu bortkommenterad eftersom jag inte skrivit all kod själv. men den kan enkelt aktiveras igen genom att ta bort kommentarstecknerna. 
+
 
 
 
