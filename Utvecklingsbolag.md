@@ -16,7 +16,10 @@ margin: 0 auto;
     grid-row-gap: 20px;
     grid-column-gap: 20px;
 `
-Men det blev problem med detta eftersom på laptopen fick alla 6 julklappstipsen plats på en rad och det var inte det resultatet jag ville ha. Men jag löste det genom att sätta ` max-width: 800px;` på grid diven. 
+Men det blev problem med detta eftersom på laptopen fick alla 6 julklappstipsen plats på en rad och det var inte det resultatet jag ville ha. Men jag löste det genom att lägga till ` max-width: 800px;` på grid diven. Detta fungerade eftersom endast 3 julklappsdivar går in på 800px. Det kanske finns en smartare grid inställning för detta men min lösning fungerade också bra på alla device jag har provat. Julklappstipsbilderna ville jag ha en transparant bakgrund på och jag editerade då dessa i photoshop och la till ett transparant lager. Jag använde samma styling med den trasparanta bakgrunden som jag gjorde för räknardiven på huvudsidan. Jag använde också samma mörkröda färg på texten på denna sidan som jag gjorde på huvudsidan. Jag la även till en hoover som gör att bilden förstoras med 1.5px när man har musen över. `-ms-transform: scale(1.5);
+-webkit-transform: scale(1.5); 
+transform: scale(1.5); `
+Sidan består av samma huvudkomponenter som huvudsidan, det vill säga den har samma header, footer och bakgrundsbild. 
 
 
 
