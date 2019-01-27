@@ -7,6 +7,17 @@ Sen skapade jag innehållet på huvudsidan och försökte få det att fungera p�
 
 Nästa steg blev att skapa en meny som alltid ligger till vänster uppe i headen. Jag började med att lägga in två divar. En som innehåller en knapp som används för att visa menyn (dropbtn) och en för själva menyinnehållet (dropdown-content). För knappen använde jag en bild som visar en så kallad hamburgarmeny så att man förstår att man kan nå en meny genom att klicka på knappen. I dropdown-content la jag tre divar med en länk i vaje och sedan stylade jag allt i min css. Jag satte en ljusgå bakgrund och gjorde även en hoover som ändade färgen på divaran till snäppet mörkare när man drog med musen över `.dropdown-content a:hover {background-color: #ddd}`. Jag satte även ` display: none;` på dropdown-content så att den inte ska synas från början. Jag satte även `position: absolute;` eftersom jag alltid vill ha den på samma ställe. I javascripten la jag till en lyssnare på knappens onclick händelse. När man trycker på knappen ändrar den stylingen på dropdown-content så att den blir synlig med `toggle("show")`. Dett gör att menyn visas när man trycker på knappen. Jag la till yttligare en lyssnare som kollar om man klickar utanför menyn och då döljs menyn om den visas. Detta gjorde jag genom att skapa en if sats som säger att om man klickar någonstans som inte är på menyknappen så tar den `remove('show');`.
 
+Nästa steg blev att göra en ny sida med julklappstips som jag la in i en av länkarna på dropdown menyn. Här använde jag mig utan en grid som inehåller sex divar. Varje div inehåller ett julklappstips. Varje julklappstips behöver en fix storlek. Jag ville också att sidan skulle fungera på alla olika device och upplösningar och därför måste griden dynamsikt justera hur många julklappsgtips som visas på varje rad. På en liten mobil ska det vara en colum och 6 rader medans på en laptop vill jag ha 3 columer och 2 rader. Detta löstes genom följande css:
+`
+margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    grid-template-rows: repeat(2, 200px);
+    grid-row-gap: 20px;
+    grid-column-gap: 20px;
+`
+Men det blev problem med detta eftersom på laptopen fick alla 6 julklappstipsen plats på en rad och det var inte det resultatet jag ville ha. Men jag löste det genom att sätta ` max-width: 800px;` på grid diven. 
+
 
 
 
